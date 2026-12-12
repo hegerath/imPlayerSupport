@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support – Impediment player</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #1c1e26;
+      --muted: #525866;
+      --primary: #0066ff;
+      --primary-hover: #0052cc;
+      --border: #d9deea;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      margin-bottom: 24px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+
+    .app-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      margin: 0;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    p {
+      margin-top: 0;
+      color: var(--text);
+    }
+
+    .info-box {
+      background: #f0f5ff;
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      margin-top: 14px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 12px 14px;
+      font-size: 1rem;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      background: #fff;
+      color: var(--text);
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.15);
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 14px 20px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #ffffff;
+      background-color: var(--primary);
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    button:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .status {
+      margin-top: 14px;
+      font-weight: 600;
+      display: none;
+      padding: 12px;
+      border-radius: 8px;
+    }
+
+    .status.success {
+      display: block;
+      background: #e8f8ed;
+      color: #146c2e;
+    }
+
+    .status.error {
+      display: block;
+      background: #fdecea;
+      color: #a61d24;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 8px;
+    }
+
+    a {
+      color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="header">
+        <img class="app-icon" src="app_icon.png" alt="" />
+        <div>
+          <h1>Impediment player – Support</h1>
+          <p class="subtitle">Hilfe & Kontakt zum barrierefreien Musik-Player</p>
+        </div>
+      </div>
+
+      <p>
+        <strong>Impediment player</strong> ist ein bewusst einfach gestalteter Musik-Player für iPhone und iPad.
+        Mit großen, gut erkennbaren Bedienelementen ermöglicht die App Menschen mit geistiger Beeinträchtigung
+        das unkomplizierte Abspielen ihrer Lieblingsmusik.
+      </p>
+
+      <div class="info-box">
+        <strong>Wichtige Hinweise zur Nutzung:</strong><br />
+        Für das Abspielen der Playlisten wird ein aktives <strong>Apple-Music-Abonnement</strong> sowie die Freigabe
+        des Zugriffs auf die Apple-Music-Mediathek benötigt. Playlisten können über das Plus-Symbol („Playlist auswählen“)
+        hinterlegt und anschließend über die großen Farbtasten gestartet, gestoppt oder gewechselt werden.
+      </div>
+    </section>
+
+    <section class="card" id="kontakt">
+      <h2>Kontakt & Support-Anfrage</h2>
+      <p>
+        Haben Sie Fragen zur Einrichtung, Anregungen oder benötigen Sie Unterstützung?
+        Schreiben Sie uns gerne eine Nachricht über das Formular oder direkt per E-Mail an
+        <a href="mailto:deine-email@beispiel.de">deine-email@beispiel.de</a>.
+      </p>
+
+      <!-- HIER DEINEN KOSTENLOSEN ACCESS KEY VON WEB3FORMS EINTRAGEN -->
+      <form id="supportForm" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="DEIN-WEB3FORMS-ACCESS-KEY" />
+        <input type="hidden" name="subject" value="Support-Anfrage: Impediment player" />
+        <input type="checkbox" name="botcheck" style="display: none;" />
+
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Ihr Name" required />
+
+        <label for="email">E-Mail-Adresse für Rückfragen</label>
+        <input type="email" id="email" name="email" placeholder="name@beispiel.de" required />
+
+        <label for="topic">Thema</label>
+        <select id="topic" name="topic">
+          <option value="Hilfe bei der Einrichtung">Hilfe bei der Einrichtung</option>
+          <option value="Problem melden">Problem melden</option>
+          <option value="Verbesserungsvorschlag">Verbesserungsvorschlag</option>
+          <option value="Sonstiges">Sonstiges</option>
+        </select>
+
+        <label for="message">Nachricht</label>
+        <textarea id="message" name="message" placeholder="Wie können wir helfen?" required></textarea>
+
+        <button type="submit">Nachricht senden</button>
+        <div id="formStatus" class="status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="card" id="datenschutz">
+      <h2>Datenschutz</h2>
+      <p>
+        Die App <strong>Impediment player</strong> erhebt und speichert keine personenbezogenen Daten auf externen Servern.
+        Der Zugriff auf Apple Music erfolgt ausschließlich lokal auf Ihrem Gerät über die offiziellen Schnittstellen von Apple (MusicKit).
+        Daten, die Sie freiwillig über das obenstehende Kontaktformular absenden, werden ausschließlich zur Bearbeitung Ihrer Anfrage verwendet.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Impediment player &middot; <a href="#datenschutz">Datenschutz</a> &middot; <a href="#kontakt">Kontakt</a>
+    </footer>
+  </main>
+
+  <script>
+    const form = document.getElementById("supportForm");
+    const statusBox = document.getElementById("formStatus");
+
+    form.addEventListener("submit", async function (event) {
+      event.preventDefault();
+      statusBox.className = "status";
+      statusBox.textContent = "Nachricht wird gesendet...";
+      statusBox.style.display = "block";
+
+      const formData = new FormData(form);
+
+      try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          body: formData
+        });
+        const result = await response.json();
+
+        if (result.success) {
+          statusBox.className = "status success";
+          statusBox.textContent = "Vielen Dank! Ihre Nachricht wurde erfolgreich versendet.";
+          form.reset();
+        } else {
+          statusBox.className = "status error";
+          statusBox.textContent = "Beim Senden ist ein Fehler aufgetreten. Bitte schreiben Sie direkt per E-Mail.";
+        }
+      } catch (error) {
+        statusBox.className = "status error";
+        statusBox.textContent = "Netzwerkfehler beim Senden. Bitte nutzen Sie alternativ den direkten E-Mail-Link.";
+      }
+    });
+  </script>
+</body>
+</html>
